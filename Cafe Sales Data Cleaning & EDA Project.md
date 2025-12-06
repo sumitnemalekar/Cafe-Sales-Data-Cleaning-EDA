@@ -5,8 +5,9 @@ This project is about cleaning messy cafe sales data and exploring it to find us
 ## **Steps Performed**
 
 ### 1. **Data Cleaning**
-- Removed rows with missing values in key columns
-- Filled missing values in `Payment Method` and `Location` with "Unknown"
+* Checked for missing values
+* Checked duplicates
+* Verified data ranges like Year, Engine Size, Mileage and Price
 - Converted `Quantity`, `Price`, `Total Spent` to numeric type
 - Fixed `ERROR` and `UNKNOWN` entries
 - Converted `Transaction Date` to proper datetime format
@@ -26,16 +27,6 @@ This project is about cleaning messy cafe sales data and exploring it to find us
 
 ---
 
-## **Key Insights**
-- **Most sold item:** Coffee
-- **Popular payment:** Credit Card
-- **Top location:** In-store sales
-- **Busiest month:** October
-- **Transaction sizes:** Mostly Medium ($5-$10)
-- **Sales trend:** Highest in mid-year
-
----
-
 ## **Tools Used**
 - Python
 - Pandas
@@ -46,11 +37,25 @@ This project is about cleaning messy cafe sales data and exploring it to find us
 
 ---
 
-## **How to Run**
--Install the required libraries:
--pip install pandas numpy matplotlib seaborn
--Open Jupyter Notebook
--Run each cell one by one
+## Project Files
+
+* `.ipynb` notebook with the full analysis
+* Dataset file (`.csv`)
+* README file
+---
+
+---
+
+## How to Run the Notebook
+
+1. Install the required libraries:
+
+```
+pip install pandas numpy matplotlib seaborn
+```
+
+2. Open Jupyter Notebook
+3. Run each cell one by one
 
 ---
 
